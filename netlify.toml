@@ -15,3 +15,7 @@
   for = "/index.html"
   [headers.values]
     Cache-Control = "no-cache"
+
+# Fail closed on potential leaked credentials before publish.
+[[plugins]]
+  package = "./plugins/secret-gate"
